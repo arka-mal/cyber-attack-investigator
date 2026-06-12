@@ -1,0 +1,10 @@
+2024-01-15 08:01:12 WARN  sshd[1234]: Failed password for user admin from 192.168.1.105 port 54321
+2024-01-15 08:01:15 WARN  sshd[1234]: Failed password for user admin from 192.168.1.105 port 54321
+2024-01-15 08:01:18 WARN  sshd[1234]: Failed password for user admin from 192.168.1.105 port 54321
+2024-01-15 08:01:20 WARN  sshd[1234]: Failed password for user admin from 192.168.1.105 port 54321
+2024-01-15 08:01:25 INFO  sshd[1234]: Accepted password for admin from 192.168.1.105 port 54321
+2024-01-15 08:02:10 INFO  sudo[5678]: admin : TTY=pts/0 ; PWD=/root ; USER=root ; COMMAND=/bin/bash
+2024-01-15 08:03:45 WARN  kernel: Nmap scan detected from 192.168.1.105
+2024-01-15 08:05:00 WARN  kernel: Nmap scan detected from 192.168.1.105
+2024-01-15 08:10:33 INFO  ftpd[9012]: Data transfer: 45MB sent to 192.168.1.105
+2024-01-15 08:11:00 INFO  ftpd[9012]: Data transfer: 120MB sent to 192.168.1.105
